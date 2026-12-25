@@ -37,8 +37,8 @@ class PrayerWidgetProvider : AppWidgetProvider() {
         val status = PrayerCalculator.getStatus()
 
         val layoutId = when {
-            minH >= 260 -> R.layout.widget_4x6
-            minW >= 220 -> R.layout.widget_4x2
+            minH >= 220 -> R.layout.widget_4x6
+            minW >= 200 -> R.layout.widget_4x2
             else -> R.layout.widget_2x2
         }
 
