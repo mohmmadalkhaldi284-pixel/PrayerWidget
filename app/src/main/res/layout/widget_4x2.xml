@@ -1,0 +1,40 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="#EE0F172A">
+
+    <TextView
+        android:id="@+id/tv_next_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#10B981"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_next_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/tv_remaining"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#E2E8F0"
+        android:textSize="15sp"
+        android:paddingTop="6dp" />
+
+    <TextView
+        android:id="@+id/tv_elapsed"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#F59E0B"
+        android:textSize="14sp"
+        android:paddingTop="4dp" />
+</LinearLayout>
