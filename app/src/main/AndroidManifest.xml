@@ -23,5 +23,6 @@
                 android:name="android.appwidget.provider"
                 android:resource="@xml/prayer_widget_info" />
         </receiver>
+        <uses-permission android:name="android.permission.INTERNET" />
     </application>
 </manifest>
